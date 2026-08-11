@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLR Management — Croft</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 20C4 20 3 11 9 6.5C13 3.5 19 4 19 4C19 4 19.5 10 16.5 14C13 18.5 4 20 4 20Z" fill="#C8D4C6"/></svg></div>
+      <div><div class="brand-name">Croft</div><div class="brand-sub">Estate Agronomy</div></div>
+    </div>
+    <nav class="nav">
+      <div class="nav-label">Operations</div>
+      <a class="nav-item" href="dashboard.html">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Dashboard
+      </a>
+      <a class="nav-item active" href="glr-management.html">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+        Green Leaf Receipts
+      </a>
+      <a class="nav-item" href="#">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l1.5-5A2 2 0 0 1 6.4 5.5H14l3 3h3.5a1 1 0 0 1 1 1.2l-1 4.3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M3 12v4a2 2 0 0 0 2 2h.5M13.5 8.5V13h6.7"/></svg>
+        Farm Visits
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <a class="nav-item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15 1.65 1.65 0 0 0 3 14H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.68 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06A2 2 0 1 1 7.11 4.29l.06.06A1.65 1.65 0 0 0 9 4.68 1.65 1.65 0 0 0 10 3.17V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.32 9c.14.36.4.66.74.84A1.65 1.65 0 0 0 21 10h.09a2 2 0 0 1 0 4H21a1.65 1.65 0 0 0-1.6 1.09z"/></svg>Settings</a>
+      <a class="nav-item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 2-3 4"/><path d="M12 17h.01"/></svg>Support</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" id="glrSearch" placeholder="Search GLR records…" oninput="filterTable()">
+      </div>
+      <div class="topbar-icons">
+        <div class="icon-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="dot"></span></div>
+        <div class="icon-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <div class="avatar">JD</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="page-head">
+        <div>
+          <div class="page-title">GLR Management</div>
+          <div class="page-sub">Track and manage Green Leaf Receipts across every farming operation.</div>
+        </div>
+        <div class="head-actions">
+          <button class="btn btn-secondary" onclick="filterGrade()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 3H2l8 9.46V19l4 2v-8.54z"/></svg>
+            Filter
+          </button>
+          <button class="btn btn-secondary" onclick="exportCSV()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+            Export
+          </button>
+          <a href="create-glr.html" class="btn btn-primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>
+            Create GLR
+          </a>
+        </div>
+      </div>
+
+      <div class="card table-card">
+        <table id="glrTable">
+          <thead>
+            <tr>
+              <th>Bill No.</th><th>Date</th><th>Farmer Name</th><th>Vendor Code</th>
+              <th>Leaf Grade</th><th>Farm</th><th>FLC</th><th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr onclick="location.href='record-detail.html'" style="cursor:pointer;">
+              <td class="mono" style="font-weight:700;">#10294</td>
+              <td class="mono">Oct 12, 2023</td>
+              <td class="farmer-cell"><div class="avatar-sm" style="background:#3E4E3C;">JD</div>John Doe</td>
+              <td class="mono">VND-482</td>
+              <td><span class="chip grade-a">Grade A</span></td>
+              <td><a class="link-farm" href="#">North Ridge Plot</a></td>
+              <td class="mono">FLC-8821</td>
+              <td><button class="row-menu" onclick="event.stopPropagation();showMenu(this)">⋮</button></td>
+            </tr>
+            <tr onclick="location.href='record-detail.html'" style="cursor:pointer;">
+              <td class="mono" style="font-weight:700;">#10293</td>
+              <td class="mono">Oct 11, 2023</td>
+              <td class="farmer-cell"><div class="avatar-sm" style="background:#4D5C4B;">AS</div>Alice Smith</td>
+              <td class="mono">VND-185</td>
+              <td><span class="chip grade-b">Grade B</span></td>
+              <td><a class="link-farm" href="#">Valley Section B</a></td>
+              <td class="mono">FLC-3304</td>
+              <td><button class="row-menu" onclick="event.stopPropagation();showMenu(this)">⋮</button></td>
+            </tr>
+            <tr onclick="location.href='record-detail.html'" style="cursor:pointer;">
+              <td class="mono" style="font-weight:700;">#10292</td>
+              <td class="mono">Oct 10, 2023</td>
+              <td class="farmer-cell"><div class="avatar-sm" style="background:#26462F;">RJ</div>Robert Johnson</td>
+              <td class="mono">VND-992</td>
+              <td><span class="chip grade-a">Grade A</span></td>
+              <td><a class="link-farm" href="#">East Fields</a></td>
+              <td class="mono">FLC-1109</td>
+              <td><button class="row-menu" onclick="event.stopPropagation();showMenu(this)">⋮</button></td>
+            </tr>
+            <tr onclick="location.href='record-detail.html'" style="cursor:pointer;">
+              <td class="mono" style="font-weight:700;">#10291</td>
+              <td class="mono">Oct 09, 2023</td>
+              <td class="farmer-cell"><div class="avatar-sm" style="background:#C5A354;">MW</div>Maria Wong</td>
+              <td class="mono">VND-224</td>
+              <td><span class="chip grade-c">Grade C</span></td>
+              <td><a class="link-farm" href="#">Highland Tract</a></td>
+              <td class="mono">FLC-5542</td>
+              <td><button class="row-menu" onclick="event.stopPropagation();showMenu(this)">⋮</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-footer">
+          <div id="entryCount">Showing 1–4 of 4 entries</div>
+          <div class="pager">
+            <button class="nav-arrow">‹</button>
+            <button class="active">1</button>
+            <button class="nav-arrow">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+function filterTable(){
+  const q = document.getElementById('glrSearch').value.toLowerCase();
+  const rows = document.querySelectorAll('#glrTable tbody tr');
+  let visible = 0;
+  rows.forEach(r => {
+    const match = r.textContent.toLowerCase().includes(q);
+    r.style.display = match ? '' : 'none';
+    if(match) visible++;
+  });
+  document.getElementById('entryCount').textContent = `Showing ${visible} of ${rows.length} entries`;
+}
+
+let gradeFilter = null;
+function filterGrade(){
+  const grades = ['grade-a','grade-b','grade-c',null];
+  gradeFilter = grades[(grades.indexOf(gradeFilter)+1) % grades.length];
+  const rows = document.querySelectorAll('#glrTable tbody tr');
+  let visible = 0;
+  rows.forEach(r => {
+    const chip = r.querySelector('.chip');
+    const match = !gradeFilter || (chip && chip.classList.contains(gradeFilter));
+    r.style.display = match ? '' : 'none';
+    if(match) visible++;
+  });
+  document.getElementById('entryCount').textContent = `Showing ${visible} of ${rows.length} entries`;
+}
+
+function exportCSV(){
+  const rows = document.querySelectorAll('#glrTable tr');
+  const csv = Array.from(rows).map(r =>
+    Array.from(r.querySelectorAll('th,td')).slice(0,-1).map(c => '"'+c.textContent.trim()+'"').join(',')
+  ).join('\n');
+  const a = document.createElement('a');
+  a.href = 'data:text/csv;charset=utf-8,' + encodeURIComponent(csv);
+  a.download = 'glr-records.csv';
+  a.click();
+}
+
+function showMenu(btn){
+  alert('Actions: View · Edit · Delete\n(Row: ' + btn.closest('tr').querySelector('td').textContent + ')');
+}
+</script>
+</body>
+</html>

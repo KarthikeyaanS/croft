@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Green Leaf Receipt — Croft</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 20C4 20 3 11 9 6.5C13 3.5 19 4 19 4C19 4 19.5 10 16.5 14C13 18.5 4 20 4 20Z" fill="#C8D4C6"/></svg></div>
+      <div><div class="brand-name">Croft</div><div class="brand-sub">Estate Agronomy</div></div>
+    </div>
+    <nav class="nav">
+      <div class="nav-label">Operations</div>
+      <a class="nav-item" href="dashboard.html">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Dashboard
+      </a>
+      <a class="nav-item active" href="glr-management.html">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+        Green Leaf Receipts
+      </a>
+      <a class="nav-item" href="#">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l1.5-5A2 2 0 0 1 6.4 5.5H14l3 3h3.5a1 1 0 0 1 1 1.2l-1 4.3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        Farm Visits
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <a class="nav-item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15 1.65 1.65 0 0 0 3 14H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.68 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06A2 2 0 1 1 7.11 4.29l.06.06A1.65 1.65 0 0 0 9 4.68 1.65 1.65 0 0 0 10 3.17V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.32 9c.14.36.4.66.74.84A1.65 1.65 0 0 0 21 10h.09a2 2 0 0 1 0 4H21a1.65 1.65 0 0 0-1.6 1.09z"/></svg>Settings</a>
+      <a class="nav-item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 2-3 4"/><path d="M12 17h.01"/></svg>Support</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" placeholder="Search resources, fields, or records…">
+      </div>
+      <div class="topbar-icons">
+        <div class="icon-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/></svg><span class="dot"></span></div>
+        <div class="avatar">JD</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="crumb"><a href="glr-management.html">GLR</a> <span>›</span> Create Receipt</div>
+      <div class="page-head">
+        <div>
+          <div class="page-title">Create Green Leaf Receipt</div>
+          <div class="page-sub">Log a new intake from the field, bag by bag.</div>
+        </div>
+        <div class="autosave" id="autosaveTag">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          Draft auto-saved at 10:42 AM
+        </div>
+      </div>
+
+      <div class="form-shell">
+
+        <!-- OVERVIEW -->
+        <div class="card form-section">
+          <div class="section-head stitch" style="border-top:none;" onclick="toggleSection(this)">
+            <div class="section-head-left">
+              <div class="section-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+              <div class="section-title">Overview</div>
+            </div>
+            <svg class="chevron open" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2.4"><path d="M18 15l-6-6-6 6"/></svg>
+          </div>
+          <div class="section-body">
+            <div class="form-row cols-4">
+              <div><label>Bill No.</label><input class="input" placeholder="Enter bill no." oninput="autosave()"></div>
+              <div><label>Date</label><input class="input" type="date" oninput="autosave()"></div>
+              <div><label>Farmer Name</label><input class="input" placeholder="Search or enter name" oninput="autosave()"></div>
+              <div><label>Vendor Code</label>
+                <select class="input" onchange="autosave()">
+                  <option>Select vendor code</option>
+                  <option>VND-482</option>
+                  <option>VND-185</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div><label>Farm</label>
+                <select class="input" onchange="autosave()">
+                  <option>Select farm</option>
+                  <option>North Ridge A1</option>
+                  <option>Valley Section B</option>
+                </select>
+              </div>
+              <div><label>GRN Batch No.</label><input class="input" placeholder="GRN-" oninput="autosave()"></div>
+              <div><label>PO Number</label><input class="input" placeholder="Enter PO number" oninput="autosave()"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BAG WEIGHT METRICS -->
+        <div class="card form-section">
+          <div class="section-head stitch" style="border-top:none;" onclick="toggleSection(this)">
+            <div class="section-head-left">
+              <div class="section-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg></div>
+              <div class="section-title">Bag Weight Metrics</div>
+            </div>
+            <svg class="chevron open" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2.4"><path d="M18 15l-6-6-6 6"/></svg>
+          </div>
+          <div class="section-body">
+            <table class="bag-table" id="bagTable">
+              <thead><tr><th style="width:44px;"></th><th>G.W. (kg)</th><th>T.W. (kg)</th><th>M.R. (%)</th><th>N.W. (kg)</th><th>Rate (₹)</th><th>Amt. (₹)</th></tr></thead>
+              <tbody id="bagBody">
+                <tr>
+                  <td><div class="bag-num">1</div></td>
+                  <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+                  <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+                  <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+                  <td><input class="input calc" placeholder="Calc." readonly></td>
+                  <td><input class="input" placeholder="0.00" oninput="calcRow(this)"></td>
+                  <td><input class="input calc" placeholder="Calc." readonly></td>
+                </tr>
+                <tr>
+                  <td><div class="bag-num">2</div></td>
+                  <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+                  <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+                  <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+                  <td><input class="input calc" placeholder="Calc." readonly></td>
+                  <td><input class="input" placeholder="0.00" oninput="calcRow(this)"></td>
+                  <td><input class="input calc" placeholder="Calc." readonly></td>
+                </tr>
+              </tbody>
+            </table>
+            <button class="add-bag" type="button" onclick="addBag()">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg>
+              Add bag
+            </button>
+          </div>
+        </div>
+
+        <!-- QUALITY METRICS -->
+        <div class="card form-section">
+          <div class="section-head" style="border-top:none;" onclick="toggleSection(this)">
+            <div class="section-head-left">
+              <div class="section-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20C4 20 3 11 9 6.5C13 3.5 19 4 19 4C19 4 19.5 10 16.5 14C13 18.5 4 20 4 20Z"/></svg></div>
+              <div class="section-title">Quality Metrics</div>
+            </div>
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+          <div class="section-body collapsed">
+            <div class="form-row cols-4">
+              <div><label>1L+B (%)</label><input class="input" placeholder="0" oninput="autosave()"></div>
+              <div><label>2L+B (%)</label><input class="input" placeholder="0" oninput="autosave()"></div>
+              <div><label>3L+B (%)</label><input class="input" placeholder="0" oninput="autosave()"></div>
+              <div><label>Damaged (%)</label><input class="input" placeholder="0" oninput="autosave()"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HARVEST DETAILS -->
+        <div class="card form-section">
+          <div class="section-head" style="border-top:none;" onclick="toggleSection(this)">
+            <div class="section-head-left">
+              <div class="section-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+              <div class="section-title">Harvest Details</div>
+            </div>
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+          <div class="section-body collapsed">
+            <div class="form-row">
+              <div><label>Harvest Date</label><input class="input" type="date" oninput="autosave()"></div>
+              <div><label>Plucking Type</label>
+                <select class="input" onchange="autosave()">
+                  <option>Select type</option>
+                  <option>Fine</option>
+                  <option>Medium</option>
+                  <option>Coarse</option>
+                </select>
+              </div>
+              <div><label>Field Section</label><input class="input" placeholder="e.g. A1-North" oninput="autosave()"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTION ALLOCATION -->
+        <div class="card form-section">
+          <div class="section-head" style="border-top:none;" onclick="toggleSection(this)">
+            <div class="section-head-left">
+              <div class="section-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+              <div class="section-title">Production Allocation</div>
+            </div>
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+          <div class="section-body collapsed">
+            <div class="form-row">
+              <div><label>Production Batch No.</label><input class="input" placeholder="PB-" oninput="autosave()"></div>
+              <div><label>Dispatch Batch No.</label><input class="input" placeholder="DSP-" oninput="autosave()"></div>
+              <div><label>Taken for Prodn. (kg)</label><input class="input" placeholder="0.00" oninput="autosave()"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAYMENT & COSTING -->
+        <div class="card form-section">
+          <div class="section-head stitch" style="border-top:none;" onclick="toggleSection(this)">
+            <div class="section-head-left">
+              <div class="section-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/></svg></div>
+              <div class="section-title">Payment &amp; Costing</div>
+            </div>
+            <svg class="chevron open" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2.4"><path d="M18 15l-6-6-6 6"/></svg>
+          </div>
+          <div class="section-body">
+            <div class="form-row">
+              <div><label>Petrol Cost (₹)</label><input class="input" id="petrolCost" value="0.00" oninput="calcCosts()"></div>
+              <div><label>PO Labor Cost <span style="text-transform:none;color:var(--ink-300);">(₹/kg N.W.)</span></label><input class="input" id="poLabor" value="0.00" oninput="calcCosts()"></div>
+              <div><label>Farmer Labor Cost <span style="text-transform:none;color:var(--ink-300);">(₹/kg N.W.)</span></label><input class="input" id="farmerLabor" value="0.00" oninput="calcCosts()"></div>
+            </div>
+            <div class="cost-summary">
+              <div class="cost-box"><div class="l">Total Labor Cost</div><div class="v" id="totalLabor">₹0.00</div></div>
+              <div class="cost-box"><div class="l">Farmer Payment</div><div class="v pos" id="farmerPayment">₹0.00</div></div>
+              <div class="cost-box"><div class="l">Total Amount</div><div class="v pos" id="totalAmount">₹0.00</div></div>
+              <div class="cost-box"><div class="l">Balance</div><div class="v" id="balance">₹0.00</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-footer">
+          <a href="glr-management.html" class="btn btn-secondary">Cancel</a>
+          <button class="btn btn-primary" onclick="saveGLR()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
+            Save GLR
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+// --- Section toggle ---
+function toggleSection(head){
+  const body = head.nextElementSibling;
+  const chevron = head.querySelector('.chevron');
+  body.classList.toggle('collapsed');
+  chevron.classList.toggle('open');
+}
+
+// --- Bag row calculation: NW = GW - TW - (GW * MR/100), Amt = NW * Rate ---
+function calcRow(input){
+  const row = input.closest('tr');
+  const inputs = row.querySelectorAll('input');
+  const gw = parseFloat(inputs[1].value) || 0;
+  const tw = parseFloat(inputs[2].value) || 0;
+  const mr = parseFloat(inputs[3].value) || 0;
+  const rate = parseFloat(inputs[5].value) || 0;
+  const nw = Math.max(0, gw - tw - (gw * mr / 100));
+  const amt = nw * rate;
+  inputs[4].value = nw > 0 ? nw.toFixed(2) : '';
+  inputs[6].value = amt > 0 ? amt.toFixed(2) : '';
+  calcCosts();
+  autosave();
+}
+
+// --- Add bag row ---
+let bagCount = 2;
+function addBag(){
+  bagCount++;
+  const tbody = document.getElementById('bagBody');
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td><div class="bag-num">${bagCount}</div></td>
+    <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+    <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+    <td><input class="input" placeholder="0.0" oninput="calcRow(this)"></td>
+    <td><input class="input calc" placeholder="Calc." readonly></td>
+    <td><input class="input" placeholder="0.00" oninput="calcRow(this)"></td>
+    <td><input class="input calc" placeholder="Calc." readonly></td>`;
+  tbody.appendChild(tr);
+}
+
+// --- Cost summary ---
+function calcCosts(){
+  let totalNW = 0, totalAmt = 0;
+  document.querySelectorAll('#bagBody tr').forEach(row => {
+    const inputs = row.querySelectorAll('input');
+    totalNW += parseFloat(inputs[4].value) || 0;
+    totalAmt += parseFloat(inputs[6].value) || 0;
+  });
+  const petrol = parseFloat(document.getElementById('petrolCost').value) || 0;
+  const poL = parseFloat(document.getElementById('poLabor').value) || 0;
+  const fL = parseFloat(document.getElementById('farmerLabor').value) || 0;
+  const laborCost = (poL + fL) * totalNW + petrol;
+  const farmerPay = totalAmt;
+  const total = farmerPay + laborCost;
+  document.getElementById('totalLabor').textContent = '₹' + laborCost.toFixed(2);
+  document.getElementById('farmerPayment').textContent = '₹' + farmerPay.toFixed(2);
+  document.getElementById('totalAmount').textContent = '₹' + total.toFixed(2);
+  document.getElementById('balance').textContent = '₹' + (total - laborCost).toFixed(2);
+}
+
+// --- Autosave indicator ---
+let saveTimer;
+function autosave(){
+  clearTimeout(saveTimer);
+  const tag = document.getElementById('autosaveTag');
+  tag.innerHTML = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/></svg> Saving…`;
+  saveTimer = setTimeout(()=>{
+    const now = new Date();
+    tag.innerHTML = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Draft auto-saved at ${now.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}`;
+  }, 800);
+}
+
+// --- Save GLR ---
+function saveGLR(){
+  alert('GLR saved successfully!');
+  location.href = 'glr-management.html';
+}
+</script>
+</body>
+</html>
